@@ -30,7 +30,7 @@
 </div>
 
 <p align="center">
-    <a href="https://github.com/Avinash55o">
+    <a href="https://github.com/avinashboruah">
       <img src="https://streak-stats.demolab.com/?user=avinashboruah&theme=dracula&hide_border=true" alt="GitHub Streak">
     </a>
 </p>
